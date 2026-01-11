@@ -176,7 +176,6 @@
 (define-read-only (get-current-timestamp)
     (var-get global-timestamp)
 )
-
 ;; Public Functions
 (define-public (create-partnership 
     (partner-2 principal)
