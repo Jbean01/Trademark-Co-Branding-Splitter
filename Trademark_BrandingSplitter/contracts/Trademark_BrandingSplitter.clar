@@ -244,7 +244,6 @@
         (ok partnership-id)
     )
 )
-
 (define-public (add-revenue (partnership-id uint) (amount uint))
     (let
         (
