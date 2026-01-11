@@ -294,7 +294,6 @@
         (ok true)
     )
 )
-
 (define-public (withdraw-earnings (partnership-id uint))
     (let
         (
