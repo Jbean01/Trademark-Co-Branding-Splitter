@@ -335,7 +335,6 @@
         (ok partner-balance)
     )
 )
-
 (define-public (deactivate-partnership (partnership-id uint))
     (let
         (
