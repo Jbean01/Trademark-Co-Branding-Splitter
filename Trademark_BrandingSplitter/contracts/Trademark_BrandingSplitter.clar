@@ -355,7 +355,6 @@
         (ok true)
     )
 )
-
 (define-public (reactivate-partnership (partnership-id uint))
     (let
         (
